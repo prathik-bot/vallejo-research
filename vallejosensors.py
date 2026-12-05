@@ -1,8 +1,9 @@
 # Version 1
+import os
 import requests
 import folium
 
-API_KEY = '9A211F43-55E7-11F0-81BE-42010A80001F'
+API_KEY = os.environ["PURPLEAIR_API_KEY"]  # set this in your shell, never commit it
 
 # Bounding box around Vallejo, CA
 # parameters for the API request

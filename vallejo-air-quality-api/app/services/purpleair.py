@@ -26,7 +26,7 @@ class PurpleAirService:
         try:
             response = requests.get(
                 self.BASE_URL,
-                headers={"X-API-Key": "9A211F43-55E7-11F0-81BE-42010A80001F"},
+                headers={"X-API-Key": PURPLEAIR_API_KEY},
                 params=params,
                 timeout=10
             )
